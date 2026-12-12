@@ -8,7 +8,7 @@ Output these six sections, in this order, and nothing else.
 
 **a) Failing both tests**
 
-Items that fail the date test and the age test. Worst first, ordered by days since "Date last ask sent". For each: ID, project, item, owner, days elapsed since the last ask.
+Items that fail the date test and the age test. Worst first, ordered by the days the age test measured. For each: ID, project, item, owner, days elapsed, and which date they count from (last ask or raised). Items with both dates blank go first, marked "no dates".
 
 **b) Drafted messages**
 

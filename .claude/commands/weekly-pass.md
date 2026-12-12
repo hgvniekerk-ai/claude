@@ -33,4 +33,4 @@ Ask these three questions, do not answer them:
 2. Which dependency has been open longest, and what is the next channel for it?
 3. What did you build this week that nobody requested?
 
-Then stop. Do not propose improvements to the ledger, do not score or rank beyond the ordering asked for, do not suggest new columns, statuses or files. Do not edit any file.
+Then stop. The ledger's columns, statuses and files stay as they are, and the only ordering is the one asked for above. Edit no file: the user pastes the output into `WEEKLY.md`.

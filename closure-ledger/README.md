@@ -14,7 +14,7 @@ This folder holds items only, never analysis.
 Run from Claude Code in this repository.
 
 `/weekly-pass`
-Reads `LEDGER.md` and `RULES.md` and prints, in order: items failing both tests worst first with days elapsed; for each, the next channel and a drafted message under 60 words for it; items whose owner is not a named person; items marked CLOSED with no closure line; the Friday three. It prints to the screen. Paste the output plus your three answers into a new dated block in `WEEKLY.md`.
+Reads `LEDGER.md` and `RULES.md` and prints, in order: items failing both tests worst first with days elapsed; for each, the next channel and a drafted message under 60 words for it; items whose owner is not a named person; items marked CLOSED with no closure line; the count of closures by ASK and by ABSORB, all time and in the last 7 days; the Friday three. It prints to the screen. Paste the output plus your three answers into a new dated block in `WEEKLY.md`.
 
 `/log-close <ID>`
 Asks two questions — what closed it and on whose word, and whether it was ASK or ABSORB — then writes the closure line into that row, sets the status to CLOSED, and stops.

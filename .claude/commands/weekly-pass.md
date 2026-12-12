@@ -4,7 +4,7 @@ description: Run the weekly closure pass over the ledger
 
 Read `closure-ledger/LEDGER.md` and `closure-ledger/RULES.md`. Apply the tests in RULES.md to every row. Use today's real date to calculate elapsed days.
 
-Output these five sections, in this order, and nothing else.
+Output these six sections, in this order, and nothing else.
 
 **a) Failing both tests**
 
@@ -22,7 +22,11 @@ Items whose owner is a team, a process, or blank.
 
 Items with status CLOSED and an empty or malformed closure line.
 
-**e) The Friday three**
+**e) ASK and ABSORB count**
+
+Among items with status CLOSED and a well-formed closure line: how many were closed by ASK and how many by ABSORB, all time and in the last 7 days. Take the date from the closure line.
+
+**f) The Friday three**
 
 Ask these three questions, do not answer them:
 1. What closed this week, and was it by ASK or by ABSORB?

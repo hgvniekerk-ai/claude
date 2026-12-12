@@ -12,7 +12,7 @@ Items that fail the date test and the age test. Worst first, ordered by days sin
 
 **b) Drafted messages**
 
-For each item in (a), one message under 60 words. Address the named owner. State the fact, make the ask, propose a date for them to correct. One question. One date. No preamble, no apology, no explanation of why you are asking. No sign-off.
+For each item in (a), name the next channel: a different named person who can move it, or the same owner through a different medium (call, meeting, site visit). Then one message under 60 words for that channel, addressed to whoever it reaches; for a call or meeting, it is what you say. State the fact, make the ask, propose a date for them to correct. One question. One date. The message opens with the fact and ends with the date: nothing before, nothing after.
 
 **c) Owner is not a named person**
 

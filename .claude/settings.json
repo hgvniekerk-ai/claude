@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git push -u origin claude/jolly-mayer-jvmr35)",
+      "Bash(git push origin claude/jolly-mayer-jvmr35)"
+    ]
+  }
+}
